@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sarah Esemuze Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icons -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <!-- Logo -->
+        <h2 class="logo">SE</h2>
+
+        <!-- Desktop Links -->
+        <nav id="navLinks" class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#portfolio">Portfolio</a>
+
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menuBtn" class="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Overlay (for blur background) -->
+    <div id="overlay"></div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <!-- LEFT TEXT -->
+        <div class="hero-text">
+          <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
+          <h1>Sarah Esemuze</h1>
+
+          <h3>I am a web developer</h3>
+
+          <p class="description">
+            I help businesses build modern websites that improve credibility,
+            attract customers, and create better online experiences. Whether
+            it’s a business website, landing page, or e-commerce store, my focus
+            is on building websites that not only look professional but also
+            support business growth.
+          </p>
+
+          <div class="buttons">
+            <a href="#projects" class="btn primary">
+              Explore My Work <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="#contact" class="btn secondary"> Work With Me </a>
+          </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="hero-image">
+          <img src="myimage1.jpeg" alt="Design Image" height="400" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-container">
+        <!-- LEFT CONTENT -->
+        <div class="about-text">
+          <p class="section-label">ABOUT ME</p>
+
+          <h2>
+            Passionate About <br />
+            Building Digital <br />
+            Experiences
+          </h2>
+
+          <p class="about-description">
+            I'm Sarah Esemuze, a passionate web developer dedicated to creating
+            clean, responsive, and user-friendly websites. I specialize in
+            turning ideas into visually appealing digital experiences that not
+            only look great but also perform seamlessly. With a strong eye for
+            design and functionality, I focus on delivering solutions that
+            enhance user engagement and business growth.
+          </p>
+        </div>
+
+        <!-- RIGHT CARD -->
+        <div class="about-card">
+          <h3>My Approach</h3>
+
+          <div class="approach-item">
+            <div class="icon"><i class="fas fa-lightbulb"></i></div>
+            <div>
+              <h4>Problem Solving</h4>
+              <p>Understanding your needs and delivering creative solutions</p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="icon"><i class="fas fa-laptop-code"></i></div>
+            <div>
+              <h4>Responsive Design</h4>
+              <p>Beautiful websites that work on all devices</p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h4>Performance</h4>
+              <p>Fast-loading, optimized websites</p>
+            </div>
+          </div>
+
+          <div class="approach-item">
+            <div class="icon"><i class="fas fa-heart"></i></div>
+            <div>
+              <h4>User Experience</h4>
+              <p>Intuitive, engaging digital experiences</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn primary">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <!-- SECTION HEADER -->
+        <div class="section-header">
+          <p class="section-label">FEATURED PROJECTS</p>
+          <div class="line"></div>
+        </div>
+
+        <!-- PROJECT GRID -->
+        <div class="projects-grid">
+          <!-- PROJECT 1 -->
+          <div class="project-card" data-index="1">
+            <div class="project-image-wrapper">
+              <div class="project-image blue">
+                <img src="wordpress.png" alt="" height="300" />
+              </div>
+              <!-- OVERLAY -->
+              <div class="project-overlay">
+                <button class="view-btn" data-project="E-Commerce Redesign">
+                  <a
+                    href="https://orange-armadillo-554758.hostingersite.com/"
+                    class="view-btn"
+                    >View Website</a
+                  >
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3>E-Commerce Redesign</h3>
+              <p>
+                Modern, responsive online store with improved user interface and
+                checkout experience.
+              </p>
+
+              <div class="tags">
+                <span>Responsive</span>
+                <span>Elementor</span>
+                <span>WordPress</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 2 -->
+          <div class="project-card" data-index="2">
+            <div class="project-image-wrapper">
+              <div class="project-image green">
+                <img src="use.png" alt="" height="300" />
+              </div>
+              <!-- OVERLAY -->
+              <div class="project-overlay">
+                <button class="view-btn">
+                  <a href="beddings.html" class="view-btn">View Project</a>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3>Beddings Site</h3>
+              <p>
+                functional e-commerce system with cart persistence using
+                localStorage, dynamic rendering, and real-time price updates.
+              </p>
+
+              <div class="tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 3 -->
+          <div class="project-card" data-index="3">
+            <div class="project-image-wrapper">
+              <div class="project-image brown">
+                <img src="log.png" alt="" height="300" />
+              </div>
+              <!-- OVERLAY -->
+              <div class="project-overlay">
+                <button class="view-btn">
+                  <a href="project2.html" class="view-btn">View Project</a>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3>Logistics Website</h3>
+              <p>Logistics website with counter and tracking</p>
+
+              <div class="tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 4 -->
+          <div class="project-card" data-index="4">
+            <div class="project-image-wrapper">
+              <div class="project-image purple">
+                <img src="screenrocket.png" alt="" height="300" />
+              </div>
+              <!-- OVERLAY -->
+              <div class="project-overlay">
+                <button class="view-btn">
+                  <a href="project1.html" class="view-btn">View Project</a>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <h3>RocketMan Project</h3>
+              <p>Simple rocketman website .</p>
+
+              <div class="tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <h5 class="section-subtitle">SKILLS & EXPERTISE</h5>
+        <h2 class="section-title">My Technical Skills</h2>
+
+        <div class="skills-wrapper">
+          <!-- LEFT: Skill Bars -->
+          <div class="skills-left">
+            <div class="skill">
+              <div class="skill-info">
+                <span>HTML5</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-info">
+                <span>CSS3</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-info">
+                <span>WordPress</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-width="88%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Skill Cards -->
+          <div class="skills-right">
+            <div class="skill-card">
+              <h3>Frontend Development</h3>
+              <p>
+                Building responsive, fast and visually appealing user
+                interfaces.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <h3>UI/UX Design</h3>
+              <p>
+                Designing intuitive experiences with modern design principles.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <h3>Website Optimization</h3>
+              <p>Improving speed, SEO, and performance for better results.</p>
+            </div>
+
+            <div class="skill-card">
+              <h3>E-commerce Development</h3>
+              <p>Creating high-converting online stores and product pages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h5 class="section-subtitle">GET IN TOUCH</h5>
+        <h2 class="section-title center">Let's Work Together</h2>
+
+        <p class="contact-text">
+          Have a project in mind or want to collaborate? I'd love to hear from
+          you!
+        </p>
+
+        <!-- Email Button -->
+        <a href="mailto:sarahesemuze@gmail.com" class="email-btn">
+          sarahesemuze@gmail.com
+        </a>
+
+        <!-- Contact Card -->
+        <div class="contact-card">
+          <h3>Contact Information</h3>
+
+          <div class="contact-item">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <p>Email</p>
+              <a href="mailto:sarahesemuze@gmail.com">sarahesemuze@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <p>LinkedIn</p>
+              <a href="#">Sarah Esemuze</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon"><i class="fab fa-github"></i></div>
+            <div>
+              <p>GitHub</p>
+              <a href="#">Esoah</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="submit">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo / Name -->
+        <div class="footer-brand">
+          <h2>Sarah Esemuze</h2>
+          <p>Building modern, responsive and user-friendly websites.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <!-- Social Links -->
+        <div class="footer-social">
+          <h4>Connect</h4>
+
+          <a href="#" class="social-item">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+
+          <a href="#" class="social-item">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+
+          <a href="mailto:sarahesemuze@gmail.com" class="social-item">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+          </a>
+        </div>
+      </div>
+      <a href="https://wa.me/2348170251609" class="whatsApp">
+        <img src="whatsApp.png" alt="" height="70" width="70" />
+      </a>
+
+      <!-- Bottom -->
+      <div class="footer-bottom">
+        <p>© 2026 Sarah Esemuze. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
